@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep Voice Saathi chat and weather requests in TanStack server functions so model credentials and third-party requests stay off farmers' devices; keep conversations unpersisted unless the user asks to save them.
